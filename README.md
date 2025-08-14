@@ -7,7 +7,7 @@ I'm a Dev shaped Ops Engineer from Washington.
 - 👯 I’m looking to collaborate on Python Projects
 - 🤔 I’m looking for help with Developing Rental Asset Manager into a Production App
 - 💬 Ask me about DevOps
-- 📫 How to reach me: github@v6-networks.com
+- 📫 How to reach me: See Linkedin on profile page
 - 😄 Pronouns: He/Him
 
 
