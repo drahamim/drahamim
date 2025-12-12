@@ -23,5 +23,7 @@ I'm a Dev shaped Ops Engineer from Washington.
 ![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=drahamim&theme=radical)
 
 ## :mortar_board: Certifications
-![Github Adminstration Certification Badge](https://images.credly.com/size/200x200/images/34880f37-8ec8-4542-a78a-73ba6647208e/image.png)
+![Github Adminstration Certification Badge](https://images.credly.com/size/204x204/images/34880f37-8ec8-4542-a78a-73ba6647208e/image.png)
+![GitHub Migrations Partner Delivery Credential Badge](https://images.credly.com/size/190x190/images/965532be-0de5-469c-b7aa-266440f4b6eb/blob)
 <img src="https://learn.microsoft.com/media/learn/certification/badges/github-copilot.svg" height="180" width="180">
+
