@@ -25,5 +25,7 @@ I'm a Dev shaped Ops Engineer from Washington.
 ## :mortar_board: Certifications
 ![Github Adminstration Certification Badge](https://images.credly.com/size/204x204/images/34880f37-8ec8-4542-a78a-73ba6647208e/image.png)
 ![GitHub Migrations Partner Delivery Credential Badge](https://images.credly.com/size/190x190/images/965532be-0de5-469c-b7aa-266440f4b6eb/blob)
-<img src="https://learn.microsoft.com/media/learn/certification/badges/github-copilot.svg" height="180" width="180">
+<a href="https://learn.microsoft.com/api/credentials/share/en-us/DanielRahamim-3159/A3D4F5C8E6981B7D?sharingId=8140C346B3AA97E3"><img src="https://learn.microsoft.com/media/learn/certification/badges/github-copilot.svg" height="180" width="180"></a>
+<a href="https://learn.microsoft.com/api/credentials/share/en-us/DanielRahamim-3159/F072D387C2F90467?sharingId=8140C346B3AA97E3"><img src="https://learn.microsoft.com/media/learn/certification/badges/microsoft-certified-associate-badge.svg" height="180" width="180"></a>
+
 
